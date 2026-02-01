@@ -1,0 +1,22 @@
+# Build
+/build/
+
+# MacOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
+
+# CMake
+/CMakeFiles/
+/CMakeCache.txt
+/*.cmake
+
+# Compiled
+*.o
+*.obj
+*.so
+*.a
+*.dylib
+test_runner
