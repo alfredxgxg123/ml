@@ -110,3 +110,46 @@ Dense(400->10) → (10)
 ```
 
 Good luck! 🎯
+
+---
+
+## 🚀 Advanced Extension: Training & Backpropagation
+
+**After completing the forward pass, add training capabilities!**
+
+See **[TRAINING_GUIDE.md](TRAINING_GUIDE.md)** for the complete extension.
+
+### What's Included:
+
+1. **Backpropagation** - Gradient computation through all layers
+2. **Loss Functions** - Cross-entropy and MSE with gradients
+3. **Optimizers** - SGD, SGD+Momentum, Adam
+4. **Dataset Loading** - MNIST and synthetic data
+5. **Training Loop** - Complete training pipeline
+
+### Quick Overview:
+
+```cpp
+// Create trainable network
+DenseLayerTrainable layer1(784, 128);
+ReLUTrainable relu();
+DenseLayerTrainable layer2(128, 10);
+
+// Define loss and optimizer
+CrossEntropyLoss loss;
+Adam optimizer(0.001);
+
+// Train!
+Trainer trainer(layers, &loss, &optimizer);
+trainer.train(train_loader, val_loader, 10);
+```
+
+**Time to complete:** 8-10 hours
+
+**What you'll learn:**
+- How backpropagation actually works
+- Gradient computation through layers
+- How optimizers like Adam work
+- Complete training pipeline
+
+**Start with:** Loss functions (easiest), then optimizers, then backprop (hardest)

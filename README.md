@@ -42,6 +42,8 @@ ml/
 
 ## Quick Overview
 
+### Foundational Projects
+
 | Project | What It Does | Key Innovation | When to Use |
 |---------|--------------|----------------|-------------|
 | **RL** | Learn through trial & error | Q-learning algorithm | Games, robotics, decisions |
@@ -50,17 +52,31 @@ ml/
 | **LSTM** | Long-term memory | Forget/input/output gates | Long sequences, text |
 | **Transformer** | Global attention | Self-attention mechanism | Modern NLP, any sequences |
 
+### Advanced Projects (See [ADVANCED_PROJECTS.md](ADVANCED_PROJECTS.md))
+
+| Project | What It Does | Difficulty | Used In |
+|---------|--------------|------------|---------|
+| **CUDA** | GPU Programming | Hard | PyTorch, TensorFlow |
+| **PPO** | Policy Optimization | Medium | ChatGPT RLHF |
+| **RLHF** | Learn from Human Feedback | Hard | ChatGPT, Claude |
+| **DPO** | Direct Preference Learning | Medium | Zephyr, LLaMA 2 |
+| **RLAIF** | AI Feedback (not human) | Medium | Constitutional AI |
+
 ## 🚀 Quick Start
 
 **New here? Read these guides:**
 
-1. **[GETTING_STARTED.md](GETTING_STARTED.md)** ⭐ - Complete guide (quick start + deep strategies)
+1. **[GETTING_STARTED.md](GETTING_STARTED.md)** ⭐ - Complete guide for foundational projects
 2. **[COMPARISON.md](COMPARISON.md)** - Understand differences between architectures
+3. **[ADVANCED_PROJECTS.md](ADVANCED_PROJECTS.md)** 🚀 - CUDA, PPO, RLHF, DPO (ChatGPT techniques!)
 
 **Or jump right in:**
 ```bash
+# Start with foundations
 cd rl && mkdir build && cd build && cmake .. && make && ./rl_tests
-# Then open src/grid_world.cpp and implement the TODOs!
+
+# Or advanced (if you've completed foundations)
+cd ppo && mkdir build && cd build && cmake .. && make && ./ppo_tests
 ```
 
 ## What's Different?
@@ -258,11 +274,25 @@ A:
 
 ## Next Steps After Completing
 
-1. **Add Backpropagation** - Implement gradient descent
-2. **Add Optimizers** - SGD, Adam, RMSprop
-3. **Train on Real Data** - MNIST, CIFAR-10, text datasets
-4. **Compare with PyTorch** - See how frameworks implement these
-5. **Build Hybrid Models** - Combine architectures (CNN+RL, etc.)
+### ✅ Available Now: Training Extension
+
+**Add backpropagation and training to CNN!**
+
+See `cnn/TRAINING_GUIDE.md` - includes:
+- ✅ Backpropagation through all layers
+- ✅ Loss functions (Cross-entropy, MSE)
+- ✅ Optimizers (SGD, SGD+Momentum, Adam)
+- ✅ Dataset loading (MNIST, synthetic)
+- ✅ Complete training loop
+
+**Time:** 8-10 hours | **Difficulty:** Medium-Hard
+
+### Future Extensions
+
+1. **Add to Other Projects** - Backprop for RNN/LSTM/Transformer
+2. **Train on Real Data** - CIFAR-10, ImageNet, text datasets
+3. **Compare with PyTorch** - See how frameworks implement these
+4. **Build Hybrid Models** - Combine architectures (CNN+RL, etc.)
 
 ## Contributing
 
